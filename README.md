@@ -102,19 +102,7 @@ npm run dev
 
 ---
 
-##  Contributing
 
-Contributions are welcome! Feel free to fork this repo and submit a pull request.
-
----
-
-##  Contact
-
- Your Name
-[your-email@example.com](mailto:your-email@example.com)
- GitHub: https://github.com/your-username
-
----
 
 ##  Acknowledgements
 
