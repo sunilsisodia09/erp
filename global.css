@@ -1,0 +1,55 @@
+/* RESET */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: Arial, Helvetica, sans-serif;
+}
+
+/* BODY */
+
+body{
+background:#f4f6f9;
+min-height:100vh;
+}
+
+/* PAGE WRAPPER */
+
+.page-container{
+width:100%;
+min-height:100vh;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:flex-start;
+padding:40px;
+}
+
+/* CARD STYLE */
+
+.card{
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 4px 12px rgba(0,0,0,0.1);
+width:500px;
+}
+
+/* HEADINGS */
+
+h1{
+margin-bottom:20px;
+color:#333;
+}
+
+h2{
+margin-bottom:20px;
+color:#444;
+}
+
+h3{
+margin-top:20px;
+margin-bottom:10px;
+color:#555;
+}

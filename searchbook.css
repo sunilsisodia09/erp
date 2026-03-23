@@ -1,0 +1,152 @@
+/* PAGE WRAPPER */
+
+#library-search-book-page{
+
+min-height:100vh;
+
+background:#f4f6f9;
+
+display:flex;
+
+flex-direction:column;
+
+align-items:center;
+
+padding-top:60px;
+
+padding-left:15px;
+padding-right:15px;
+
+}
+
+/* TITLE */
+
+#library-search-book-page .search-title{
+
+font-size:28px;
+
+margin-bottom:20px;
+
+color:#333;
+
+text-align:center;
+
+}
+
+/* SEARCH INPUT */
+
+#library-search-book-page .search-input{
+
+width:300px;
+
+max-width:100%;
+
+padding:10px;
+
+border:1px solid #ccc;
+
+border-radius:6px;
+
+margin-bottom:25px;
+
+}
+
+/* TABLE WRAPPER (important for mobile scrolling) */
+
+#library-search-book-page .table-wrapper{
+width:100%;
+overflow-x:auto;
+}
+
+/* TABLE */
+
+#library-search-book-page .search-table{
+
+width:600px;
+
+border-collapse:collapse;
+
+background:white;
+
+box-shadow:0 4px 12px rgba(0,0,0,0.1);
+
+border-radius:8px;
+
+overflow:hidden;
+
+}
+
+/* TABLE HEADER */
+
+#library-search-book-page th{
+
+background:#007bff;
+
+color:white;
+
+padding:12px;
+
+text-align:center;
+
+}
+
+/* TABLE DATA */
+
+#library-search-book-page td{
+
+padding:10px;
+
+text-align:center;
+
+border-bottom:1px solid #eee;
+
+}
+
+/* ROW HOVER */
+
+#library-search-book-page tr:hover{
+
+background:#f1f1f1;
+
+}
+
+
+/* ---------------- TABLET ---------------- */
+
+@media (max-width:768px){
+
+#library-search-book-page .search-title{
+font-size:24px;
+}
+
+#library-search-book-page .search-input{
+width:90%;
+}
+
+#library-search-book-page .search-table{
+width:100%;
+}
+
+}
+
+
+/* ---------------- MOBILE ---------------- */
+
+@media (max-width:480px){
+
+#library-search-book-page .search-title{
+font-size:20px;
+}
+
+#library-search-book-page .search-input{
+width:100%;
+padding:9px;
+}
+
+#library-search-book-page th,
+#library-search-book-page td{
+font-size:13px;
+padding:8px;
+}
+
+}

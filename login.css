@@ -1,0 +1,26 @@
+.login-container{
+
+width:300px;
+margin:auto;
+margin-top:100px;
+display:flex;
+flex-direction:column;
+gap:10px;
+
+}
+
+input{
+
+padding:8px;
+border:1px solid gray;
+
+}
+
+button{
+
+padding:10px;
+background:#007bff;
+color:white;
+border:none;
+
+}
